@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anshu Sanpui | Premium Photographer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Desktop Cursor Glow -->
+    <div id="cursor-glow" class="cursor-glow"></div>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <p>Loading Magic...</p>
+        </div>
+    </div>
+
+    <!-- Backgrounds -->
+    <div class="mandala-bg"></div>
+    <div class="bg-animation"></div>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <header class="hero scroll-reveal">
+            <div class="profile-container">
+                <div class="golden-ring">
+                    <img src="assets/profile.jpg" alt="Anshu Sanpui" class="profile-img" onerror="this.src='https://via.placeholder.com/150/1a1a1a/D4AF37?text=Anshu'">
+                </div>
+                <div class="verified-badge"><i class="fas fa-check-circle"></i></div>
+            </div>
+            
+            <h3 class="brand-name">The Photo Genic</h3>
+            <h1 class="photographer-name">Anshu Sanpui</h1>
+            <p class="tagline">Capturing Cinematic & Magical Moments</p>
+            
+            <!-- Stats / Social Proof -->
+            <div class="stats-container scroll-reveal">
+                <div class="stat-box">
+                    <h4 class="counter" data-target="500">0</h4><span>+</span>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="stat-box">
+                    <h4 class="counter" data-target="1200">0</h4><span>+</span>
+                    <p>Photoshoots</p>
+                </div>
+                <div class="stat-box">
+                    <h4>4.9</h4><i class="fas fa-star gold-star"></i>
+                    <p>Rating</p>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <a href="https://wa.me/919735866237?text=Hi%20Anshu,%20I%20would%20like%20to%20book%20a%20shoot!" class="btn btn-gold ripple" target="_blank">Book Your Shoot</a>
+                <button id="shareBtn" class="btn btn-glass ripple"><i class="fas fa-share-nodes"></i> Share</button>
+            </div>
+        </header>
+
+        <!-- Services Section -->
+        <section class="services-section scroll-reveal">
+            <h2 class="section-title">My Expertise</h2>
+            <div class="services-grid">
+                <div class="service-card"><i class="fas fa-ring"></i><span>Wedding</span></div>
+                <div class="service-card"><i class="fas fa-heart"></i><span>Pre-Wedding</span></div>
+                <div class="service-card"><i class="fas fa-user"></i><span>Portrait</span></div>
+                <div class="service-card"><i class="fas fa-video"></i><span>Cinematic</span></div>
+            </div>
+        </section>
+
+        <!-- Portfolio Gallery -->
+        <section class="gallery-section scroll-reveal">
+            <h2 class="section-title">Recent Magic</h2>
+            <div class="gallery-grid">
+                <!-- Using placeholder images, replace src with actual assets -->
+                <div class="gallery-item"><img src="assets/photo (3).jpeg" alt="Wedding"></div>
+                <div class="gallery-item"><img src="assets/photo (1).jpg" alt="Pre Wedding"></div>
+                <div class="gallery-item"><img src="assets/photo (2).jpeg" alt="Portrait"></div>
+                <div class="gallery-item"><img src="assets/photo (5).jpeg" alt="Cinematic"></div>
+                <div class="gallery-item"><img src="assets/photo (4).jpeg" alt="Event"></div>
+                <div class="gallery-item"><img src="assets/photo (6).jpeg" alt="pre-wedding"></div>
+            </div>
+        </section>
+
+        <!-- Client Reviews -->
+        <section class="reviews-section scroll-reveal">
+            <h2 class="section-title">Client Love</h2>
+            <div class="review-card">
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p>"Anshu made our wedding look like a movie! Absolutely brilliant photography and so professional."</p>
+                <h4>- Rahul & Sneha</h4>
+            </div>
+            
+        </section>
+
+        <!-- Social & Contact Links -->
+        <section class="links-section scroll-reveal">
+            <h2 class="section-title">Connect With Me</h2>
+            
+            <a href="https://www.instagram.com/cine_magic_anshu29" class="glass-card ripple" target="_blank">
+                <div class="card-content"><i class="fab fa-instagram icon"></i><span>Instagram Portfolio</span></div>
+                <i class="fas fa-chevron-right arrow"></i>
+            </a>
+
+            <a href="https://www.facebook.com/share/1D5rFkjD2D/" class="glass-card ripple" target="_blank">
+                <div class="card-content"><i class="fab fa-facebook-f icon"></i><span>Facebook Page</span></div>
+                <i class="fas fa-chevron-right arrow"></i>
+            </a>
+
+            <a href="https://wa.me/919735866237" class="glass-card ripple" target="_blank">
+                <div class="card-content"><i class="fab fa-whatsapp icon"></i><span>WhatsApp Chat</span></div>
+                <i class="fas fa-chevron-right arrow"></i>
+            </a>
+
+            <a href="tel:+919735866237" class="glass-card ripple">
+                <div class="card-content"><i class="fas fa-phone-alt icon"></i><span>+91 9735866237</span></div>
+                <i class="fas fa-chevron-right arrow"></i>
+            </a>
+
+            <a href="https://maps.app.goo.gl/zFeq7WtgdjSgFFmJ9" class="glass-card ripple" target="_blank">
+                <div class="card-content"><i class="fas fa-map-marker-alt icon"></i><span>Joynagar Mazilpur Studio</span></div>
+                <i class="fas fa-chevron-right arrow"></i>
+            </a>
+        </section>
+
+        <!-- Footer Actions -->
+        <footer class="footer scroll-reveal">
+            <div class="footer-actions">
+                <button id="downloadVcard" class="btn-action ripple"><i class="fas fa-address-book"></i> Save Contact</button>
+                <button id="qrBtn" class="btn-action ripple"><i class="fas fa-qrcode"></i> QR Code</button>
+            </div>
+            <p class="copyright">© 2026 The Photo Genic. All Rights Reserved.</p>
+        </footer>
+    </main>
+
+    <!-- Mobile Sticky Bottom Bar (Visible only on mobile) -->
+    <div class="mobile-sticky-bar">
+        <a href="tel:+919735866237"><i class="fas fa-phone"></i></a>
+        <a href="https://wa.me/919735866237"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/cine_magic_anshu29"><i class="fab fa-instagram"></i></a>
+        <a href="mailto:anshusanpui06@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+
+    <!-- QR Modal -->
+    <div id="qrModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3>Scan to Connect</h3>
+            <!-- Replace with actual generated QR image -->
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://wa.me/919735866237" alt="QR Code">
+            <p>Open Camera to scan</p>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast">Details copied to clipboard!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
