@@ -3,15 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anshu Sanpui | Premium Photographer</title>
+    <title>The Photo Genic | Premium Photographer & Cinematographer</title>
     <link rel="stylesheet" href="style.css">
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-
     <!-- Desktop Cursor Glow -->
     <div id="cursor-glow" class="cursor-glow"></div>
 
@@ -32,23 +31,26 @@
         <header class="hero scroll-reveal">
             <div class="profile-container">
                 <div class="golden-ring">
-                    <img src="assets/profile.jpg" alt="Anshu Sanpui" class="profile-img" onerror="this.src='https://via.placeholder.com/150/1a1a1a/D4AF37?text=Anshu'">
+                    <img src="assets/logo.jpeg" alt="The Photo Genic" class="profile-img" onerror="this.src='https://via.placeholder.com/150/1a1a1a/D4AF37?text=Logo'">
                 </div>
-                <div class="verified-badge"><i class="fas fa-check-circle"></i></div>
+                <!-- Premium Circular Verified Badge -->
+                <div class="verified-badge-green">
+                    <i class="fas fa-check check-icon-green"></i>
+                </div>
             </div>
             
-            <h3 class="brand-name">The Photo Genic</h3>
-            <h1 class="photographer-name">Anshu Sanpui</h1>
+            <h1 class="brand-name-main">The Photo Genic</h1>
+            <h3 class="tagline-team">Photographer & Cinematographer Team</h3>
             <p class="tagline">Capturing Cinematic & Magical Moments</p>
             
             <!-- Stats / Social Proof -->
             <div class="stats-container scroll-reveal">
                 <div class="stat-box">
-                    <h4 class="counter" data-target="500">0</h4><span>+</span>
+                    <h4 class="counter" data-target="200">0</h4><span>+</span>
                     <p>Happy Clients</p>
                 </div>
                 <div class="stat-box">
-                    <h4 class="counter" data-target="1200">0</h4><span>+</span>
+                    <h4 class="counter" data-target="400">0</h4><span>+</span>
                     <p>Photoshoots</p>
                 </div>
                 <div class="stat-box">
@@ -57,76 +59,120 @@
                 </div>
             </div>
 
-            <div class="action-buttons">
-                <a href="https://wa.me/919735866237?text=Hi%20Anshu,%20I%20would%20like%20to%20book%20a%20shoot!" class="btn btn-gold ripple" target="_blank">Book Your Shoot</a>
+            <div class="action-buttons" id="booking-section">
+                <a href="https://wa.me/919735866237?text=Hi%20The%20Photo%20Genic%20Team,%20I%20loved%20your%20work%20and%20would%20like%20to%20book%20a%20shoot!" class="btn btn-gold ripple" target="_blank">Book Your Shoot</a>
                 <button id="shareBtn" class="btn btn-glass ripple"><i class="fas fa-share-nodes"></i> Share</button>
             </div>
         </header>
 
         <!-- Services Section -->
         <section class="services-section scroll-reveal">
-            <h2 class="section-title">My Expertise</h2>
+            <h2 class="section-title">Our Expertise</h2>
             <div class="services-grid">
                 <div class="service-card"><i class="fas fa-ring"></i><span>Wedding</span></div>
                 <div class="service-card"><i class="fas fa-heart"></i><span>Pre-Wedding</span></div>
                 <div class="service-card"><i class="fas fa-user"></i><span>Portrait</span></div>
-                <div class="service-card"><i class="fas fa-video"></i><span>Cinematic</span></div>
+                <div class="service-card"><i class="fas fa-film"></i><span>Cinematography</span></div>
             </div>
         </section>
 
-        <!-- Portfolio Gallery -->
-        <section class="gallery-section scroll-reveal">
+        <!-- Continuous Auto-Scrolling Gallery -->
+        <section class="gallery-section scroll-reveal" id="gallery-section">
             <h2 class="section-title">Recent Magic</h2>
-            <div class="gallery-grid">
-                <!-- Using placeholder images, replace src with actual assets -->
-                <div class="gallery-item"><img src="assets/photo (3).jpeg" alt="Wedding"></div>
-                <div class="gallery-item"><img src="assets/photo (1).jpg" alt="Pre Wedding"></div>
-                <div class="gallery-item"><img src="assets/photo (2).jpeg" alt="Portrait"></div>
-                <div class="gallery-item"><img src="assets/photo (5).jpeg" alt="Cinematic"></div>
-                <div class="gallery-item"><img src="assets/photo (4).jpeg" alt="Event"></div>
-                <div class="gallery-item"><img src="assets/photo (6).jpeg" alt="pre-wedding"></div>
-            </div>
-        </section>
-
-        <!-- Client Reviews -->
-        <section class="reviews-section scroll-reveal">
-            <h2 class="section-title">Client Love</h2>
-            <div class="review-card">
-                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                <p>"Anshu made our wedding look like a movie! Absolutely brilliant photography and so professional."</p>
-                <h4>- Rahul & Sneha</h4>
+            <div class="slider-container">
+                <div class="slider-track marquee-track">
+                    <!-- Set 1 -->
+                    <div class="gallery-slide"><img src="assets/photo (3).jpg" alt="Event" onerror="this.src='https://via.placeholder.com/600x450/1a1a1a/D4AF37?text=Wedding'"></div>
+                    <div class="gallery-slide"><img src="assets/photo (1).jpg" alt="Pre Wedding" onerror="this.src='https://via.placeholder.com/600x450/1a1a1a/D4AF37?text=Pre-Wedding'"></div>
+                    <div class="gallery-slide"><img src="assets/photo (2).jpeg" alt="Wedding" onerror="this.src='https://via.placeholder.com/600x450/1a1a1a/D4AF37?text=Portrait'"></div>
+                    <div class="gallery-slide"><img src="assets/photo (5).jpeg" alt="Cinematic" onerror="this.src='https://via.placeholder.com/600x450/1a1a1a/D4AF37?text=Cinematic'"></div>
+                    
+                    <!-- Set 2 (Duplicated for seamless auto-scrolling) -->
+                    <div class="gallery-slide"><img src="assets/photo (3).jpg" alt="Event" onerror="this.src='https://via.placeholder.com/600x450/1a1a1a/D4AF37?text=Wedding'"></div>
+                    <div class="gallery-slide"><img src="assets/photo (1).jpg" alt="Pre Wedding" onerror="this.src='https://via.placeholder.com/600x450/1a1a1a/D4AF37?text=Pre-Wedding'"></div>
+                    <div class="gallery-slide"><img src="assets/photo (2).jpeg" alt="Wedding" onerror="this.src='https://via.placeholder.com/600x450/1a1a1a/D4AF37?text=Portrait'"></div>
+                    <div class="gallery-slide"><img src="assets/photo (5).jpeg" alt="Cinematic" onerror="this.src='https://via.placeholder.com/600x450/1a1a1a/D4AF37?text=Cinematic'"></div>
+                </div>
             </div>
             
+            <!-- Added See More Button -->
+            <div class="see-more-container">
+                <a href="https://www.instagram.com/the_photo_genic27" target="_blank" class="btn btn-glass ripple see-more-btn">
+                    See More Photos <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Autoplaying Video Section -->
+        <section class="featured-video-section scroll-reveal" id="video-section">
+            <h2 class="section-title">Cinematic Teaser</h2>
+            <div class="video-wrapper glass-card">
+                <video autoplay muted loop playsinline controls poster="https://via.placeholder.com/800x450/1a1a1a/D4AF37?text=Loading+Video...">
+                    <source src="assets/video1.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </section>
+
+        <!-- Reviews & Comments Section -->
+        <section class="reviews-section scroll-reveal" id="reviews-section">
+            <h2 class="section-title">Client Love</h2>
+            
+            <!-- Auto-Scrolling Reviews -->
+            <div class="slider-container" style="padding-bottom: 20px;">
+                <div class="slider-track marquee-track" id="reviewsTrack">
+                    <!-- Dynamic reviews load here via JS -->
+                </div>
+            </div>
+
+            <!-- Review Form for Approval -->
+            <div class="review-form-card glass-card">
+                <h3 class="minimal-heading">Leave a Review</h3>
+                <p class="review-disclaimer">Your review will be sent to our team for approval.</p>
+                <form id="reviewForm" class="minimal-form">
+                    <input type="text" id="reviewerName" placeholder="Your Name" required class="minimal-input">
+                    <select id="reviewRating" required class="minimal-input">
+                        <option value="5">⭐⭐⭐⭐⭐ (5/5) Amazing</option>
+                        <option value="4">⭐⭐⭐⭐ (4/5) Great</option>
+                        <option value="3">⭐⭐⭐ (3/5) Good</option>
+                        <option value="2">⭐⭐ (2/5) Fair</option>
+                        <option value="1">⭐ (1/5) Poor</option>
+                    </select>
+                    <textarea id="reviewText" placeholder="Share your experience..." required class="minimal-input" rows="3"></textarea>
+                    <button type="submit" class="btn btn-gold ripple">Submit for Approval</button>
+                </form>
+            </div>
         </section>
 
         <!-- Social & Contact Links -->
         <section class="links-section scroll-reveal">
-            <h2 class="section-title">Connect With Me</h2>
-            
-            <a href="https://www.instagram.com/cine_magic_anshu29" class="glass-card ripple" target="_blank">
-                <div class="card-content"><i class="fab fa-instagram icon"></i><span>Instagram Portfolio</span></div>
-                <i class="fas fa-chevron-right arrow"></i>
-            </a>
+            <h2 class="section-title">Connect With Us</h2>
+            <div class="links-grid">
+                <a href="https://www.instagram.com/the_photo_genic27?igsh=dndqMzV5MGQxYTdj" class="glass-card ripple" target="_blank">
+                    <div class="card-content"><i class="fab fa-instagram icon"></i><span>Instagram Portfolio</span></div>
+                    <i class="fas fa-chevron-right arrow"></i>
+                </a>
 
-            <a href="https://www.facebook.com/share/1D5rFkjD2D/" class="glass-card ripple" target="_blank">
-                <div class="card-content"><i class="fab fa-facebook-f icon"></i><span>Facebook Page</span></div>
-                <i class="fas fa-chevron-right arrow"></i>
-            </a>
+                <a href="https://www.facebook.com/share/1CMy8g8mBN/" class="glass-card ripple" target="_blank">
+                    <div class="card-content"><i class="fab fa-facebook-f icon"></i><span>Facebook Page</span></div>
+                    <i class="fas fa-chevron-right arrow"></i>
+                </a>
 
-            <a href="https://wa.me/919735866237" class="glass-card ripple" target="_blank">
-                <div class="card-content"><i class="fab fa-whatsapp icon"></i><span>WhatsApp Chat</span></div>
-                <i class="fas fa-chevron-right arrow"></i>
-            </a>
+                <a href="https://wa.me/919735866237?text=Hi%20The%20Photo%20Genic%20Team,%20I%20loved%20your%20work%20and%20would%20like%20to%20book%20a%20shoot!" class="glass-card ripple" target="_blank">
+                    <div class="card-content"><i class="fab fa-whatsapp icon"></i><span>WhatsApp Chat</span></div>
+                    <i class="fas fa-chevron-right arrow"></i>
+                </a>
 
-            <a href="tel:+919735866237" class="glass-card ripple">
-                <div class="card-content"><i class="fas fa-phone-alt icon"></i><span>+91 9735866237</span></div>
-                <i class="fas fa-chevron-right arrow"></i>
-            </a>
+                <a href="mailto:thephotogenic27@gmail.com?subject=Photoshoot%20Booking%20Inquiry" class="glass-card ripple">
+                    <div class="card-content"><i class="fas fa-envelope icon"></i><span>Email Us</span></div>
+                    <i class="fas fa-chevron-right arrow"></i>
+                </a>
 
-            <a href="https://maps.app.goo.gl/zFeq7WtgdjSgFFmJ9" class="glass-card ripple" target="_blank">
-                <div class="card-content"><i class="fas fa-map-marker-alt icon"></i><span>Joynagar Mazilpur Studio</span></div>
-                <i class="fas fa-chevron-right arrow"></i>
-            </a>
+                <a href="tel:+919735866237" class="glass-card ripple">
+                    <div class="card-content"><i class="fas fa-phone-alt icon"></i><span>+91 9735866237</span></div>
+                    <i class="fas fa-chevron-right arrow"></i>
+                </a>
+            </div>
         </section>
 
         <!-- Footer Actions -->
@@ -139,12 +185,12 @@
         </footer>
     </main>
 
-    <!-- Mobile Sticky Bottom Bar (Visible only on mobile) -->
+    <!-- Mobile Sticky Bottom Bar -->
     <div class="mobile-sticky-bar">
         <a href="tel:+919735866237"><i class="fas fa-phone"></i></a>
         <a href="https://wa.me/919735866237"><i class="fab fa-whatsapp"></i></a>
-        <a href="https://www.instagram.com/cine_magic_anshu29"><i class="fab fa-instagram"></i></a>
-        <a href="mailto:anshusanpui06@gmail.com"><i class="fas fa-envelope"></i></a>
+        <a href="https://www.instagram.com/the_photo_genic27"><i class="fab fa-instagram"></i></a>
+        <a href="mailto:thephotogenic27@gmail.com"><i class="fas fa-envelope"></i></a>
     </div>
 
     <!-- QR Modal -->
@@ -152,9 +198,22 @@
         <div class="modal-content">
             <span class="close-modal">&times;</span>
             <h3>Scan to Connect</h3>
-            <!-- Replace with actual generated QR image -->
             <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://wa.me/919735866237" alt="QR Code">
             <p>Open Camera to scan</p>
+        </div>
+    </div>
+
+    <!-- Success Animation Modal for Reviews -->
+    <div id="successModal" class="modal">
+        <div class="modal-content" style="background: transparent; border: none;">
+            <div class="success-animation">
+                <svg class="checkmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
+                    <circle class="checkmark__circle" cx="26" cy="26" r="25" fill="none" />
+                    <path class="checkmark__check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8" />
+                </svg>
+            </div>
+            <h2 style="color: #00FF66; margin-top: 20px; font-family: 'Playfair Display', serif;">Success!</h2>
+            <p style="color: white; font-size: 0.9rem;">Review sent to Anshu for approval.</p>
         </div>
     </div>
 
