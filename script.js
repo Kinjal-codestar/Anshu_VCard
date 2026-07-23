@@ -180,7 +180,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 const waMessage = `Hi Anshu!%0A%0A*New Review Request for Website*:%0A*Name*: ${name}%0A*Rating*: ${rating} Stars%0A*Review*: ${text}%0A%0AIf you like this, add it to your website!`;
                 
                 // Your approval phone number here:
-                window.open(`https://wa.me/916297418445?text=${waMessage}`, '_blank');
+                window.open(`https://wa.me/919735866237?text=${waMessage}`, '_blank');
                 
                 reviewForm.reset();
             }, 2500); // Gives 2.5 seconds for the checkmark animation to play
